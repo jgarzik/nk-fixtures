@@ -116,6 +116,11 @@ value "Video Save" binary hex:0100000001000000
 # subkey for every class.)
 key ControlSet001\Control\Class
 
+# The network store interface's persistent store: present, and empty
+# here. (Windows' key holds NSI's persisted settings.) NETIO.SYS opens
+# it as it loads, with a forced access check that could not create it.
+key ControlSet001\Control\Nsi
+
 # Services. Type 1 is a kernel driver, 2 a file system driver. Start 1 is
 # started by the kernel during initialisation, 3 on demand. ErrorControl 1
 # logs a failure and carries on. Tag places a driver in its group's line
