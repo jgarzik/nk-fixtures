@@ -116,10 +116,71 @@ value "Video Save" binary hex:0100000001000000
 # subkey for every class.)
 key ControlSet001\Control\Class
 
-# The network store interface's persistent store: present, and empty
-# here. (Windows' key holds NSI's persisted settings.) NETIO.SYS opens
-# it as it loads, with a forced access check that could not create it.
+# The network store interface's persistent store, with the subkeys a
+# Windows 10 22H2 installation has (one per NSI module and object type),
+# and no values: those are the installation's persisted network
+# settings. NETIO.SYS opens these keys as it loads, with a forced access
+# check and an owner that keeps it from creating them, so they must be
+# here, as they are on every installation.
 key ControlSet001\Control\Nsi
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}\10
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}\11
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}\12
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}\26
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}\4
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}\6
+key ControlSet001\Control\Nsi\{eb004a00-9b1a-11d4-9123-0050047759bc}\7
+key ControlSet001\Control\Nsi\{eb004a01-9b1a-11d4-9123-0050047759bc}
+key ControlSet001\Control\Nsi\{eb004a01-9b1a-11d4-9123-0050047759bc}\11
+key ControlSet001\Control\Nsi\{eb004a01-9b1a-11d4-9123-0050047759bc}\12
+key ControlSet001\Control\Nsi\{eb004a01-9b1a-11d4-9123-0050047759bc}\25
+key ControlSet001\Control\Nsi\{eb004a01-9b1a-11d4-9123-0050047759bc}\26
+key ControlSet001\Control\Nsi\{eb004a01-9b1a-11d4-9123-0050047759bc}\4
+key ControlSet001\Control\Nsi\{eb004a01-9b1a-11d4-9123-0050047759bc}\7
+key ControlSet001\Control\Nsi\{eb004a02-9b1a-11d4-9123-0050047759bc}
+key ControlSet001\Control\Nsi\{eb004a02-9b1a-11d4-9123-0050047759bc}\0
+key ControlSet001\Control\Nsi\{eb004a02-9b1a-11d4-9123-0050047759bc}\1
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\0
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\1
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\10
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\11
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\12
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\16
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\17
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\2
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\21
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\22
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\23
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\24
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\25
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\26
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\27
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\28
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\3
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\30
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\31
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\32
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\33
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\35
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\36
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\37
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\38
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\39
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\4
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\5
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\6
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\7
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\8
+key ControlSet001\Control\Nsi\{eb004a03-9b1a-11d4-9123-0050047759bc}\9
+key ControlSet001\Control\Nsi\{eb004a11-9b1a-11d4-9123-0050047759bc}
+key ControlSet001\Control\Nsi\{eb004a11-9b1a-11d4-9123-0050047759bc}\16
+key ControlSet001\Control\Nsi\{eb004a11-9b1a-11d4-9123-0050047759bc}\6
+key ControlSet001\Control\Nsi\{eb004a11-9b1a-11d4-9123-0050047759bc}\7
+key ControlSet001\Control\Nsi\{eb004a11-9b1a-11d4-9123-0050047759bc}\8
+key ControlSet001\Control\Nsi\{eb004a1c-9b1a-11d4-9123-0050047759bc}
+key ControlSet001\Control\Nsi\{eb004a1c-9b1a-11d4-9123-0050047759bc}\0
 
 # Services. Type 1 is a kernel driver, 2 a file system driver. Start 1 is
 # started by the kernel during initialisation, 3 on demand. ErrorControl 1
